@@ -1,0 +1,198 @@
+# Editable word lists for the message scam analyzer. Edit freely.
+# Grouped by rule code. Each phrase group has "english", "hinglish" and
+# "french" lists (Hinglish phrases are written in English letters).
+# The analyzer matches them with word-boundary search on lowercased text,
+# so "won" does not match "know" and "pin" does not match "spin".
+# Accents are ignored on both sides: write French with or without them.
+# French negations ("ne ... pas", "jamais") are handled in the analyzer,
+# so their list stays empty.
+# Keep every entry a plain word or phrase. Do not add regex syntax.
+# See docs/contributing-rules.md. Never name a real person here.
+patterns:
+  URGENCY_LANGUAGE:
+    english:
+      - urgent
+      - urgently
+      - immediately
+      - today only
+      - within 24 hours
+      - last chance
+      - hurry
+    hinglish:
+      - turant
+      - abhi
+      - jaldi
+      - aaj hi
+      - aaj last date
+      - 24 ghante
+    french:
+      - urgent
+      - urgence
+      - immédiatement
+      - tout de suite
+      - sans délai
+      - dans les 24 heures
+      - sous 24 heures
+      - sous 24h
+      - dernière chance
+      - dernier délai
+      - dépêchez
+      - aujourd'hui seulement
+      - avant ce soir
+  ACCOUNT_THREAT:
+    english:
+      - account blocked
+      - account suspended
+      - account closed
+      - account will be blocked
+      - account has been blocked
+      - account is blocked
+      - kyc pending
+      - kyc expired
+      - kyc blocked
+      - kyc update
+    hinglish:
+      - khata band
+      - khata blocked
+      - block ho jayega
+    french:
+      - compte bloqué
+      - compte suspendu
+      - compte désactivé
+      - blocage de votre compte
+      - suspension de votre compte
+      - fermeture de votre compte
+  REWARD_BAIT:
+    english:
+      - won
+      - winner
+      - lottery
+      - prize
+      - cashback
+      - reward
+      - free gift
+      - lucky draw
+      - congratulations you have won
+    hinglish:
+      - inaam
+      - inaam jeeta
+      - muft uphar
+    french:
+      - vous avez gagné
+      - tu as gagné
+      - gagnant
+      - gagnante
+      - loterie
+      - tombola
+      - tirage au sort
+      - cadeau gratuit
+      - un cadeau vous attend
+      - votre cadeau
+      - récompense
+  ASKS_FOR_SECRET:
+    secret_words:
+      english:
+        - otp
+        - pin
+        - cvv
+        - password
+      hinglish: []
+      french:
+        - code secret
+        - code confidentiel
+        - code de confirmation
+        - code de vérification
+        - code de validation
+        - code reçu
+        - code que vous avez reçu
+        - code sms
+        - code à 6 chiffres
+        - mot de passe
+        - cryptogramme
+    request_verbs:
+      english:
+        - share
+        - send
+        - tell
+        - give
+        - provide
+        - enter
+      hinglish:
+        - batao
+        - bhej
+        - bhejo
+      french:
+        - envoyez
+        - envoyer
+        - envoie
+        - renvoyez
+        - communiquez
+        - communiquer
+        - communique
+        - donnez
+        - donner
+        - donne
+        - partagez
+        - partager
+        - partage
+        - saisissez
+        - saisir
+        - tapez
+        - taper
+        - entrez
+        - entrer
+        - transmettez
+        - transmettre
+        - indiquez
+        - indiquer
+        - confirmez
+        - confirmer
+    negations:
+      english:
+        - do not
+        - don't
+        - dont
+        - never
+      hinglish:
+        - kabhi na
+        - kabhi mat
+        - mat
+      french: []
+  ASKS_TO_INSTALL_APP:
+    remote_apps:
+      - anydesk
+      - teamviewer
+      - quicksupport
+  AUTHORITY_IMPERSONATION:
+    english:
+      - police
+      - cbi
+      - customs
+      - rbi
+      - digital arrest
+      - bank manager
+      - income tax department
+    hinglish: []
+    french:
+      - gendarmerie
+      - douane
+      - douanes
+      - service des impôts
+      - trésor public
+      - banque centrale
+      - directeur de banque
+      - huissier
+      - mandat d'arrêt
+      - convocation judiciaire
+  SHORT_LINK:
+    domains:
+      - bit.ly
+      - tinyurl.com
+      - t.co
+      - goo.gl
+      - is.gd
+      - ow.ly
+      - buff.ly
+      - rb.gy
+      - cutt.ly
+      - tiny.cc

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: Hamarino",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Cool Paper", "canonical": "#fbfcff", "tonalRamp": ["oklch(15% 0.02 272)", "oklch(26% 0.025 272)", "oklch(38% 0.025 272)", "oklch(50% 0.022 272)", "oklch(62% 0.018 272)", "oklch(74% 0.014 272)", "oklch(86% 0.008 272)", "oklch(97% 0.004 272)"] },
+      "sheet": { "role": "neutral", "displayName": "Clean Sheet", "canonical": "#ffffff", "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(50% 0 0)", "oklch(62% 0 0)", "oklch(74% 0 0)", "oklch(86% 0 0)", "oklch(97% 0 0)"] },
+      "rule": { "role": "neutral", "displayName": "Ruled Blue-Violet", "canonical": "#c9cdf0", "tonalRamp": ["oklch(18% 0.04 280)", "oklch(29% 0.065 280)", "oklch(41% 0.08 280)", "oklch(53% 0.09 280)", "oklch(65% 0.09 280)", "oklch(76% 0.07 280)", "oklch(85% 0.05 280)", "oklch(95% 0.018 280)"] },
+      "margin-rule": { "role": "secondary", "displayName": "Margin Red", "canonical": "#d4585c", "tonalRamp": ["oklch(18% 0.05 21)", "oklch(29% 0.09 21)", "oklch(41% 0.12 21)", "oklch(52% 0.15 21)", "oklch(62% 0.15 21)", "oklch(73% 0.12 21)", "oklch(84% 0.07 21)", "oklch(95% 0.02 21)"] },
+      "ink": { "role": "primary", "displayName": "Navy Ink", "canonical": "#16215c", "tonalRamp": ["oklch(17% 0.07 271)", "oklch(28% 0.11 271)", "oklch(40% 0.14 271)", "oklch(52% 0.14 271)", "oklch(64% 0.12 271)", "oklch(75% 0.09 271)", "oklch(85% 0.055 271)", "oklch(95% 0.018 271)"] },
+      "muted": { "role": "neutral", "displayName": "Faded Ink", "canonical": "#48507f", "tonalRamp": ["oklch(17% 0.04 275)", "oklch(28% 0.07 275)", "oklch(40% 0.08 275)", "oklch(52% 0.08 275)", "oklch(64% 0.07 275)", "oklch(75% 0.055 275)", "oklch(85% 0.035 275)", "oklch(95% 0.012 275)"] },
+      "line": { "role": "neutral", "displayName": "Divider Violet", "canonical": "#a9aedb", "tonalRamp": ["oklch(17% 0.045 280)", "oklch(28% 0.075 280)", "oklch(40% 0.09 280)", "oklch(52% 0.095 280)", "oklch(64% 0.085 280)", "oklch(76% 0.065 280)", "oklch(86% 0.04 280)", "oklch(95% 0.015 280)"] },
+      "field-line": { "role": "neutral", "displayName": "Field Violet", "canonical": "#737ac0", "tonalRamp": ["oklch(17% 0.05 278)", "oklch(28% 0.09 278)", "oklch(40% 0.11 278)", "oklch(52% 0.115 278)", "oklch(61% 0.11 278)", "oklch(74% 0.08 278)", "oklch(85% 0.048 278)", "oklch(95% 0.016 278)"] },
+      "band": { "role": "primary", "displayName": "Navy Band", "canonical": "#16215c", "tonalRamp": ["oklch(17% 0.07 271)", "oklch(28% 0.11 271)", "oklch(40% 0.14 271)", "oklch(52% 0.14 271)", "oklch(64% 0.12 271)", "oklch(75% 0.09 271)", "oklch(85% 0.055 271)", "oklch(95% 0.018 271)"] },
+      "primary": { "role": "primary", "displayName": "Navy Ink", "canonical": "#16215c", "tonalRamp": ["oklch(17% 0.07 271)", "oklch(28% 0.11 271)", "oklch(40% 0.14 271)", "oklch(52% 0.14 271)", "oklch(64% 0.12 271)", "oklch(75% 0.09 271)", "oklch(85% 0.055 271)", "oklch(95% 0.018 271)"] },
+      "primary-hover": { "role": "primary", "displayName": "Bright Navy", "canonical": "#2a3a94", "tonalRamp": ["oklch(18% 0.08 271)", "oklch(29% 0.13 271)", "oklch(40% 0.15 271)", "oklch(52% 0.16 271)", "oklch(64% 0.13 271)", "oklch(75% 0.095 271)", "oklch(85% 0.055 271)", "oklch(95% 0.018 271)"] },
+      "red": { "role": "secondary", "displayName": "Red Correction Ink", "canonical": "#b3121a", "tonalRamp": ["oklch(18% 0.07 27)", "oklch(29% 0.115 27)", "oklch(40% 0.16 27)", "oklch(50% 0.19 27)", "oklch(62% 0.19 27)", "oklch(73% 0.14 27)", "oklch(84% 0.08 27)", "oklch(95% 0.022 27)"] },
+      "green": { "role": "tertiary", "displayName": "Green Ink", "canonical": "#14663a", "tonalRamp": ["oklch(17% 0.04 153)", "oklch(28% 0.07 153)", "oklch(40% 0.095 153)", "oklch(45% 0.105 153)", "oklch(62% 0.12 153)", "oklch(74% 0.12 153)", "oklch(85% 0.085 153)", "oklch(95% 0.025 153)"] },
+      "green-tint": { "role": "tertiary", "displayName": "Green Tint", "canonical": "#e3f3e8", "tonalRamp": ["oklch(17% 0.025 155)", "oklch(28% 0.04 155)", "oklch(40% 0.055 155)", "oklch(52% 0.065 155)", "oklch(64% 0.065 155)", "oklch(76% 0.055 155)", "oklch(86% 0.04 155)", "oklch(95% 0.022 155)"] },
+      "amber": { "role": "tertiary", "displayName": "Amber Ink", "canonical": "#855000", "tonalRamp": ["oklch(18% 0.04 70)", "oklch(29% 0.065 70)", "oklch(40% 0.09 70)", "oklch(49% 0.11 70)", "oklch(62% 0.135 70)", "oklch(74% 0.14 75)", "oklch(85% 0.12 80)", "oklch(95% 0.045 85)"] },
+      "amber-tint": { "role": "tertiary", "displayName": "Amber Tint", "canonical": "#fff0cc", "tonalRamp": ["oklch(18% 0.035 85)", "oklch(29% 0.055 85)", "oklch(41% 0.075 85)", "oklch(53% 0.095 85)", "oklch(65% 0.11 85)", "oklch(77% 0.115 85)", "oklch(87% 0.095 85)", "oklch(96% 0.05 87)"] },
+      "selection": { "role": "tertiary", "displayName": "Highlighter", "canonical": "#ffe58a", "tonalRamp": ["oklch(19% 0.04 93)", "oklch(31% 0.065 93)", "oklch(43% 0.085 93)", "oklch(55% 0.11 93)", "oklch(67% 0.13 93)", "oklch(79% 0.14 93)", "oklch(92% 0.115 93)", "oklch(96% 0.06 93)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The verdict word only." },
+      "headline": { "displayName": "Headline", "purpose": "Page title." },
+      "title": { "displayName": "Title", "purpose": "Section headings." },
+      "action": { "displayName": "Action", "purpose": "The what-to-do summary after the verdict." },
+      "body": { "displayName": "Body", "purpose": "Running text, controls, tabular figures." },
+      "secondary": { "displayName": "Secondary", "purpose": "Hints, metadata, counts, footer." },
+      "label": { "displayName": "Label", "purpose": "Field labels." },
+      "button": { "displayName": "Button", "purpose": "Primary buttons." },
+      "code": { "displayName": "Code", "purpose": "API keys and examples." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "pen-stroke", "value": "0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s backwards, clip-path inset(0 100% 0 0) to inset(0)", "purpose": "The verdict underline draws once; only when reduced motion is not requested." }
+    ],
+    "breakpoints": [
+      { "name": "narrow-max", "value": "40rem" },
+      { "name": "wide-min", "value": "40.0625rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action of a screen.",
+      "html": "<button class=\"ds-btn-primary\">Check</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0.625rem 1.5rem; font-family: system-ui, sans-serif; font-size: 1.125rem; font-weight: 700; line-height: 1.3; background: var(--primary, #16215c); color: var(--primary-text, #ffffff); border: 2px solid var(--primary, #16215c); border-radius: var(--radius, 6px); cursor: pointer; } .ds-btn-primary:hover { background: var(--primary-hover, #2a3a94); border-color: var(--primary-hover, #2a3a94); } .ds-btn-primary:focus-visible { outline: 3px solid var(--primary, #16215c); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.65; cursor: wait; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary actions such as revoke or reject.",
+      "html": "<button class=\"ds-btn-ghost\">Cancel</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0.5rem 1rem; font-family: system-ui, sans-serif; font-size: 1rem; font-weight: 700; line-height: 1.3; white-space: nowrap; background: var(--sheet, #ffffff); color: var(--primary, #16215c); border: 2px solid var(--line, #a9aedb); border-radius: var(--radius, 6px); cursor: pointer; } .ds-btn-ghost:hover { border-color: var(--primary, #16215c); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--primary, #16215c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "text-input",
+      "description": "Where the suspicious message is pasted.",
+      "html": "<label class=\"ds-field\">Link to check<textarea class=\"ds-input\" rows=\"4\" placeholder=\"Paste the link here\"></textarea></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 0.5rem; font-family: system-ui, sans-serif; font-weight: 700; color: var(--ink, #16215c); } .ds-input { width: 100%; min-height: 128px; padding: 0.75rem 0.875rem; font: inherit; font-weight: 400; line-height: 1.6; color: var(--ink, #16215c); background: var(--sheet, #ffffff); border: 2px solid var(--field-line, #737ac0); border-radius: var(--radius, 6px); resize: vertical; } .ds-input::placeholder { color: var(--muted, #48507f); } .ds-input:hover, .ds-input:focus-visible { border-color: var(--primary, #16215c); } .ds-input:focus-visible { outline: 3px solid var(--primary, #16215c); outline-offset: 2px; }"
+    },
+    {
+      "name": "Header Band",
+      "kind": "nav",
+      "refersTo": "header-band",
+      "description": "Brand mark, name, language switch and links on the navy band.",
+      "html": "<header class=\"ds-band\"><span class=\"ds-brand\"><svg width=\"30\" height=\"30\" viewBox=\"0 0 32 32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M26.5 9.5C23.7 5.2 18.4 3.2 13.4 4.6 7.5 6.2 3.8 11.9 4.5 17.7c.8 6.4 6.6 10.9 12.9 10.2 6-.7 10.6-5.7 10.6-11.7\"/><path d=\"M10.5 16.5l4.6 4.8L28.5 5.5\"/></svg>Hamarino</span><span class=\"ds-lang\"><button aria-pressed=\"true\">Fr</button><button aria-pressed=\"false\">En</button></span><nav class=\"ds-links\"><a href=\"#\">Check</a><a href=\"#\">Report</a></nav></header>",
+      "css": ".ds-band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 0.75rem; padding: 0.625rem 1rem; background: var(--band, #16215c); color: var(--band-ink, #ffffff); font-family: system-ui, sans-serif; line-height: 1.5; } .ds-brand { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; font-size: 1.4375rem; font-weight: 800; letter-spacing: -0.02em; } .ds-lang { display: flex; margin-left: auto; border: 1px solid var(--band-line, #6c76b8); border-radius: var(--radius, 6px); overflow: hidden; } .ds-lang button { min-width: 44px; min-height: 44px; border: none; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; } .ds-lang button[aria-pressed=\"true\"] { background: var(--band-ink, #ffffff); color: var(--band, #16215c); } .ds-links { display: flex; flex-wrap: wrap; gap: 0.25rem; width: 100%; border-top: 1px solid var(--band-line, #6c76b8); padding-top: 0.375rem; } .ds-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem; color: inherit; font-weight: 600; text-decoration: none; } .ds-links a:hover { text-decoration: underline; } .ds-band :focus-visible { outline: 3px solid var(--band-ink, #ffffff); outline-offset: 2px; } .ds-lang button:focus-visible { outline-offset: -5px; } .ds-lang button[aria-pressed=\"true\"]:focus-visible { outline-color: var(--band, #16215c); }"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tab-active",
+      "description": "Choice of input type; two by two on a phone.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab ds-tab-active\">Link</button><button class=\"ds-tab\">Message</button><button class=\"ds-tab\">UPI</button><button class=\"ds-tab\">QR code</button></div>",
+      "css": ".ds-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; padding: 1px; background: var(--line, #a9aedb); border-radius: var(--radius, 6px); } .ds-tab { min-height: 48px; padding: 0.5rem; font-family: system-ui, sans-serif; font-size: 1.0625rem; font-weight: 600; line-height: 1.3; border: none; border-radius: 5px; background: var(--sheet, #ffffff); color: var(--ink, #16215c); cursor: pointer; } .ds-tab:hover { text-decoration: underline; } .ds-tab-active { background: var(--primary, #16215c); color: var(--primary-text, #ffffff); } .ds-tab:focus-visible { outline: 3px solid var(--primary, #16215c); outline-offset: -5px; } .ds-tab-active:focus-visible { outline-color: var(--primary-text, #ffffff); }"
+    },
+    {
+      "name": "Verdict",
+      "kind": "custom",
+      "description": "Signature: the verdict word, its drawn mark, the pen stroke and the risk sentence.",
+      "html": "<section class=\"ds-verdict\"><p class=\"ds-verdict-title\"><svg class=\"ds-verdict-mark\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 5l14 14M19 5L5 19\"/></svg><span>Dangerous</span></p><svg class=\"ds-stroke\" viewBox=\"0 0 320 14\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M3 9C70 4 150 3 214 6s80 3 103-2\"/></svg><p class=\"ds-score\">Risk score: 85 out of 100</p></section>",
+      "css": ".ds-verdict { padding-left: 3.25rem; color: var(--red, #b3121a); font-family: system-ui, sans-serif; } .ds-verdict-title { position: relative; margin: 0; font-size: 3.25rem; font-weight: 800; line-height: 1.12; letter-spacing: -0.03em; } .ds-verdict-mark { position: absolute; top: 0.14em; right: calc(100% + 1rem); width: 2.25rem; height: 2.25rem; } .ds-stroke { display: block; width: 16rem; max-width: 100%; height: 0.875rem; margin-top: 0.25rem; } .ds-stroke path { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; } @media (prefers-reduced-motion: no-preference) { .ds-stroke { animation: ds-pen 0.7s 0.15s cubic-bezier(0.16, 1, 0.3, 1) backwards; } } @keyframes ds-pen { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } } .ds-score { margin: 0.5rem 0 0; font-weight: 600; line-height: 2rem; }"
+    },
+    {
+      "name": "Warning Signs",
+      "kind": "custom",
+      "description": "Signature: ruled explanations numbered in red in the margin.",
+      "html": "<ol class=\"ds-findings\"><li><p>The link uses a shortened address that hides where it goes.</p></li><li><p>The message asks you to act immediately.</p></li></ol>",
+      "css": ".ds-findings { list-style: none; margin: 0; padding: 0 0 0 3.25rem; counter-reset: ds-finding; font-family: system-ui, sans-serif; color: var(--ink, #16215c); } .ds-findings li { position: relative; counter-increment: ds-finding; margin-bottom: 1rem; } .ds-findings li::before { content: counter(ds-finding); position: absolute; right: calc(100% + 1.375rem); top: 0.125rem; display: grid; place-items: center; width: 1.625rem; height: 1.625rem; border: 2px solid var(--red, #b3121a); border-radius: 50%; background: var(--paper, #fbfcff); color: var(--red, #b3121a); font-size: 0.875rem; font-weight: 800; line-height: 1; } .ds-findings p { margin: 0; line-height: 2rem; background-image: repeating-linear-gradient(to bottom, transparent 0 calc(2rem - 1px), var(--rule, #c9cdf0) calc(2rem - 1px) 2rem); }"
+    },
+    {
+      "name": "Caution Notice",
+      "kind": "card",
+      "refersTo": "notice-caution",
+      "description": "A box that must be read before acting.",
+      "html": "<p class=\"ds-notice\">Scanning a QR code to receive money is not needed. Do not enter your PIN.</p>",
+      "css": ".ds-notice { margin: 0; padding: 0.75rem 1rem; border: 2px solid var(--amber, #855000); border-radius: var(--radius, 6px); background: var(--amber-tint, #fff0cc); color: var(--ink, #16215c); font-family: system-ui, sans-serif; font-weight: 700; line-height: 2rem; }"
+    },
+    {
+      "name": "Ruled Entry",
+      "kind": "custom",
+      "description": "A history row with its verdict chip; a ruled entry, not a card.",
+      "html": "<a class=\"ds-entry\" href=\"#\"><strong>Link</strong> <span class=\"ds-chip\">Dangerous</span><span class=\"ds-meta\">Risk score 85</span></a>",
+      "css": ".ds-entry { display: block; padding: 0.875rem 0; border-bottom: 1px solid var(--line, #a9aedb); color: var(--ink, #16215c); font-family: system-ui, sans-serif; line-height: 2rem; text-decoration: none; } .ds-entry:hover { text-decoration: underline; } .ds-entry:focus-visible { outline: 3px solid var(--primary, #16215c); outline-offset: 2px; } .ds-entry strong { font-weight: 800; margin-right: 0.5rem; } .ds-chip { display: inline-block; padding: 0 0.5rem; border: 1px solid currentColor; border-radius: var(--radius, 6px); color: var(--red, #b3121a); font-weight: 700; line-height: 1.6; } .ds-meta { display: block; color: var(--muted, #48507f); font-size: 0.9375rem; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Le cahier corrigé",
+    "overview": "A school exercise book, corrected in ink. Cool white paper, blue-violet ruled lines, a thin red margin rule, navy writing, and a navy band at the top and bottom of the page. Verifying is correcting: the verdict is written large, underlined with a pen stroke, and each warning sign is numbered in red in the margin.\n\nThe system serves a person on a modest phone who has just received a suspicious message and wants to know what to do. It is a single narrow column, calm and direct. Alarm is carried by the facts and the verdict ink, not by decoration. It loads no web font and no raster image; the few marks are authored inline SVG or drawn in CSS. Light and dark themes follow the device setting.\n\nConfirmed rejections: it must not look like a bank or a Mobile Money operator, feel like a game, load heavily, or be alarmist. The direction also refuses the blue shield with a score gauge and stacked cards.",
+    "keyCharacteristics": [
+      "One 44rem column with a red margin rule down its left side.",
+      "Navy ink writes; red is reserved for danger, errors and warning numbers.",
+      "Ruled lines sit in the margin only, over the full height of the page.",
+      "Ruled space and hairlines separate content; list entries are not cards.",
+      "Flat surfaces, no shadows, 6px corners.",
+      "One drawn motion: the pen stroke under the verdict."
+    ],
+    "rules": [
+      { "name": "The Red Pen Rule", "body": "Red marks something wrong or risky: danger, a warning sign, an error. It is never a button fill, a heading colour or an accent. The margin rule and the caret are the only other red.", "section": "colors" },
+      { "name": "The Never Colour Alone Rule", "body": "A verdict always shows its word, and the result screen adds a distinct drawn mark (check, triangle, cross, question mark). Status chips carry a text label.", "section": "colors" },
+      { "name": "The Unknown Is Ink Rule", "body": "A link that could not be checked is written in navy, neither green nor red, and shows no risk score.", "section": "colors" },
+      { "name": "The Heading Speaks Rule", "body": "A heading stands on its own, with ruled space above it.", "section": "typography" },
+      { "name": "The Ruled Margin Rule", "body": "Ruled lines, spaced by `u`, fill the margin left of the red rule over the full height of the page. They never enter the writing column. Marks and numbers sitting in the margin have an opaque paper background.", "section": "layout" },
+      { "name": "The Flat Page Rule", "body": "Nothing floats. A surface that needs separating gets space, a hairline or a border.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put the next action right after the verdict, before the evidence.",
+      "Do pair every status colour with a word, and the result verdict with its drawn mark.",
+      "Do keep ruled lines inside the margin, spaced by `u` (The Ruled Margin Rule).",
+      "Do place marks and numbers in the margin so words start on the text column.",
+      "Do use `field-line` for field borders and keep at least 3:1 against the sheet.",
+      "Do keep touch targets at 44px or more.",
+      "Do define both light and dark values for any new colour.",
+      "Do show URLs defanged, as text."
+    ],
+    "donts": [
+      "Don't imitate a bank or a Mobile Money operator, add game-like rewards, or use an alarmist tone.",
+      "Don't show a score gauge or a shield emblem; the score is read as a sentence.",
+      "Don't wrap history, campaign or key entries in cards.",
+      "Don't use red for anything that is not wrong or risky, apart from the margin rule and caret.",
+      "Don't add raster decoration; keep the page light for slow connections.",
+      "Don't add shadows.",
+      "Don't add motion beyond what conveys state; the verdict stroke draws once."
+    ]
+  }
+}
