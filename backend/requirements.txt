@@ -6,7 +6,7 @@ pydantic==2.14.0
 httpx==0.28.1
 python-multipart==0.0.32
 Pillow==13.0.0
-numpy==2.5.4
+numpy==2.5.5
 opencv-python-headless==5.0.0.93
 argon2-cffi==25.1.0
 PyJWT==2.15.1
